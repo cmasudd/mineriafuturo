@@ -1,0 +1,5 @@
+StoryMap Salar de Pular · Proyecto Ancla UDD
+
+Extrae el ZIP completo y abre index.html en un navegador moderno. StoryMap-Pular.html contiene los datos e imágenes en un solo archivo y presenta el mismo mapa interactivo cuando hay conexión. Ambas versiones requieren internet para la imagen satelital y Leaflet; sin conexión, muestran el visor cartográfico de respaldo.
+
+El proyecto académico está en evaluación. Las capas y cifras sintéticas se identifican en el relato y no representan permisos, reservas certificadas ni resultados de campo documentados para Pular.
